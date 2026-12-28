@@ -1,0 +1,169 @@
+{
+  "meshes": {
+    "20250611171318": {
+      "valid": 106004,
+      "changed": 48,
+      "on_six": 33030,
+      "changed_on_six": 48,
+      "above_2_5_pitch": [
+        145,
+        0
+      ],
+      "above_50_pitch": [
+        48,
+        0
+      ]
+    },
+    "20250611171745": {
+      "valid": 73658,
+      "changed": 37,
+      "on_six": 23076,
+      "changed_on_six": 37,
+      "above_2_5_pitch": [
+        126,
+        0
+      ],
+      "above_50_pitch": [
+        6,
+        0
+      ]
+    },
+    "20250611170257": {
+      "valid": 138218,
+      "changed": 99,
+      "on_six": 42960,
+      "changed_on_six": 99,
+      "above_2_5_pitch": [
+        745,
+        430
+      ],
+      "above_50_pitch": [
+        48,
+        0
+      ]
+    },
+    "20250611172135": {
+      "valid": 115858,
+      "changed": 33,
+      "on_six": 36042,
+      "changed_on_six": 33,
+      "above_2_5_pitch": [
+        295,
+        186
+      ],
+      "above_50_pitch": [
+        8,
+        0
+      ]
+    },
+    "20250611173014": {
+      "valid": 104815,
+      "changed": 99,
+      "on_six": 32704,
+      "changed_on_six": 99,
+      "above_2_5_pitch": [
+        316,
+        0
+      ],
+      "above_50_pitch": [
+        21,
+        0
+      ]
+    },
+    "20260225160055": {
+      "valid": 8891,
+      "changed": 0,
+      "on_six": 2716,
+      "changed_on_six": 0,
+      "above_2_5_pitch": [
+        0,
+        0
+      ],
+      "above_50_pitch": [
+        0,
+        0
+      ]
+    }
+  },
+  "initial": {
+    "holdout": 6969,
+    "median_linear_proposed": [
+      0.349802,
+      0.278264
+    ],
+    "p90_linear_proposed": [
+      1.110728,
+      0.899874
+    ],
+    "ct_count": 85,
+    "ct_median": [
+      50.0,
+      105.0
+    ],
+    "ct_zero": [
+      34,
+      0
+    ],
+    "ct_nonzero_pairs_median": [
+      67.0,
+      105.0
+    ],
+    "higher": 70,
+    "lower": 15,
+    "equal": 0
+  },
+  "held_out": {
+    "holdout": 13643,
+    "median_linear_proposed": [
+      0.290763,
+      0.24387
+    ],
+    "p90_linear_proposed": [
+      1.056586,
+      0.880663
+    ],
+    "ct_count": 231,
+    "ct_median": [
+      81.0,
+      104.0
+    ],
+    "ct_zero": [
+      31,
+      0
+    ],
+    "ct_nonzero_pairs_median": [
+      90.5,
+      102.5
+    ],
+    "higher": 156,
+    "lower": 74,
+    "equal": 1
+  },
+  "all": {
+    "holdout": 20612,
+    "median_linear_proposed": [
+      0.309619,
+      0.254376
+    ],
+    "p90_linear_proposed": [
+      1.076643,
+      0.88625
+    ],
+    "ct_count": 316,
+    "ct_median": [
+      66.5,
+      104.0
+    ],
+    "ct_zero": [
+      65,
+      0
+    ],
+    "ct_nonzero_pairs_median": [
+      83.0,
+      103.0
+    ],
+    "higher": 226,
+    "lower": 89,
+    "equal": 1
+  }
+}
